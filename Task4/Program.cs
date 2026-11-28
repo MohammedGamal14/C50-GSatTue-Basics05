@@ -35,6 +35,14 @@
             Console.WriteLine(book.Title);
             #endregion
 
+            #region Q4
+            /* Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+               assign it Genre.Science, and print it. */
+            book.BookGenre = Genre.Science;
+            Console.WriteLine(book.BookGenre);
+            #endregion
+
+
 
 
         }
