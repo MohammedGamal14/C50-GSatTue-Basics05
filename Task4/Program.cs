@@ -22,6 +22,14 @@
             // Console.WriteLine(book.password);
             #endregion
 
+            #region Q2
+            /* Add an internal int copiesInStock = 5; field to Book. Print it from Main.
+               Does it compile?
+               Answer: Yes, because internal members are accessible anywhere in the same project (assembly). */
+            Console.WriteLine(book.copiesInStock);
+            #endregion
+
+
 
         }
     }
