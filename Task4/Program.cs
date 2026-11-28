@@ -29,6 +29,12 @@
             Console.WriteLine(book.copiesInStock);
             #endregion
 
+            #region Q3
+            /* Add a public string Title; field to Book. Set it and print it from Main. */
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);
+            #endregion
+
 
 
         }
