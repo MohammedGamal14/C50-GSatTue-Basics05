@@ -1,10 +1,28 @@
 ﻿namespace Task4
 {
     internal class Program
-    {
+    {   
+        
+       enum Genre { Fiction, NonFiction, Science }
+        class Book
+        {
+            private string password = "secret";
+            internal int copiesInStock = 5;
+            public string Title;
+            public Genre BookGenre { get; set; }
+        }
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Book book = new Book();
+
+            #region Q1
+            /* Add a private string password = "secret"; field to a Book class.
+               Try to print it from Main (outside the class). What happens, and why?
+               Answer: compile-time error, because private members are accessible only inside the class. */
+            // Console.WriteLine(book.password);
+            #endregion
+
+
         }
     }
 }
