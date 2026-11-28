@@ -50,7 +50,12 @@
             Console.WriteLine((int)Genre.Science);
             #endregion
 
-
+            #region Q6
+            /* Given int genreNumber = 1;, cast it into a Genre value and print the result. */
+            int genreNumber = 1;
+            Genre genreFromNumber = (Genre)genreNumber;
+            Console.WriteLine(genreFromNumber);
+            #endregion
 
 
         }
